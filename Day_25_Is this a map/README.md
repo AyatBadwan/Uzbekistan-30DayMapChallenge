@@ -2,14 +2,21 @@
 
 An interactive 3D terrain modeling and minimalist cartographic artwork project exploring **Uzbekistan's mountains** (`Big Chimgan`, `Charvak Reservoir`, and the `Turkestan Range above Zaamin`) using **Copernicus DEM (`GLO-30`)**, **Sentinel-2 Level-2A** satellite imagery, **`Plotly`**, and **`Matplotlib`**—stretching the boundaries between realistic 3D geological block diagrams and abstract elevation line art 🇺🇿🛰️
 
-<p align="center">
-  <img src="chimgan%203D.png" alt="Chimgan and Charvak 3D Satellite Cake Slice" width="49%">
-  <img src="Zaamin%203D.png" alt="Zaamin Turkestan Range 3D Terrain Slice" width="49%">
-</p>
-
-<p align="center">
-  <img src="chimgan_lines.png" alt="Chimgan Elevation Ridgeline Poster" width="55%">
-</p>
+<table align="center">
+  <tr>
+    <td width="52%">
+      <img src="chimgan%203D.png" alt="Chimgan and Charvak 3D Satellite Cake Slice" width="100%">
+    </td>
+    <td width="48%" rowspan="2">
+      <img src="chimgan_lines.png" alt="Chimgan Elevation Ridgeline Poster" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="52%">
+      <img src="Zaamin%203D.png" alt="Zaamin Turkestan Range 3D Terrain Slice" width="100%">
+    </td>
+  </tr>
+</table>
 
 
 ---
