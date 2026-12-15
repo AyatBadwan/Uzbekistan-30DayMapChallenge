@@ -3,7 +3,7 @@
 A hydrological network and graph-theory analysis of **Central Asia** built in **Python** using **`NetworkX`**, **`GeoPandas`**, and **HydroSHEDS `HydroRIVERS`**—turning **39,551 river segments** into a directed graph (`nx.DiGraph`), tracing downstream raindrop journeys across **Uzbekistan**, delineating the upstream catchment of the **Chirchik River**, and quantifying the transboundary water origins of the **Amu Darya** and **Syr Darya** 🇺🇿💧
 
 <p align="center">
-  <img src="where_does_a_raindrop_go.png" alt="Where Does a Raindrop Go - Central Asia HydroRIVERS Network Map" width="100%">
+  <img src="where%20does%20a%20raindrop%20go.png"" alt="Where Does a Raindrop Go - Central Asia HydroRIVERS Network Map" width="100%">
 </p>
 
 ---
