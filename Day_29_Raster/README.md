@@ -30,6 +30,15 @@ A multi-decadal raster time-series and per-pixel change-detection analysis of **
 
 ---
 
+### 3. Per-Pixel Year-of-Change Detection (`tashkent_pixel_changes.gif`, `2003–2022`)
+* **Why `2003–2022` from a `2000–2025` Cube?** To verify a true multi-year transformation rather than a single dry summer, each candidate year is tested by comparing the **3-summer mean NDVI before (`t−3 : t`)** against the **3-summer mean NDVI after (`t : t+3`)** (`|ΔNDVI| > 0.15`). Because 3 years of context are required on both sides, the `2000–2025` archive pins down exact change years from **`2003` through `2022`**:
+  * 🔵 **Sky Blue & Teal (`2003–2008`):** Early-2000s urban infill and street-tree changes.
+  * 🟢 **Mint & Lime Green (`2009–2013`):** Canopy renewal around **Amir Temur Square** (`2009–2010`) and mid-period park shifts.
+  * 🟡 **Warm Gold & Orange (`2014–2018`):** Land clearing across the **Tashkent City** development footprint (`2017–2018`).
+  * 🔴 **Coral & Magenta (`2019–2022`):** Construction completions and new park landscaping (**Tashkent City Park**).
+
+---
+
 ## 📂 Folder Directory
 * 🎞️ `tashkent_pixel_changes.gif`: Animated year-by-year progression (`2003–2022`) of major pixel changes across central Tashkent.
 * 🖼️ `tashkent_pixels.png`: Static dark-canvas poster colouring every changed pixel by its peak year of transformation.
