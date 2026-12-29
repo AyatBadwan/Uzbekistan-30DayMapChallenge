@@ -4,7 +4,6 @@ A multi-decadal raster time-series and per-pixel change-detection analysis of **
 
 <p align="center">
   <img src="tashkent_pixel_changes.gif" alt="Animated Cumulative Pixel Changes in Central Tashkent (2003–2022)" width="49%">
-  <img src="tashkent_pixels.png" alt="Year of Major Urban Vegetation Change in Central Tashkent" width="49%">
 </p>
 
 ---
